@@ -1,0 +1,7 @@
+data/raw/
+*.csv
+*.zip
+*.tar.gz
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
